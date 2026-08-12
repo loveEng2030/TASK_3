@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Mini Cinema </h1>
+
+        <div class="movie-card">
+            <h2 id="movieName">Interstellar</h2>
+            <p> Rating:<span id="rating">10</span></p>
+            <p> Available Tickets:<span id="availableTickets">20</span></p>
+        </div>
+        <div class="Booking">
+
+            <label>Age</label>
+            <input type="number" id="age" placeholder="Enter your age">
+            <label> Cinema Hall</label>
+            <select id="cinemaHall">
+                <option value="hall1">Hall 1</option>
+                <option value="hall2">Hall 2</option>
+                <option value="hall3">Hall 3</option>
+            </select>
+            <label> Number of Tickets</label>
+            <input type="number" id="numTickets" placeholder="Enter number of tickets">
+            <button id="bookButton">Book Tickets</button>
+
+        </div>
+        <div class="result">
+            <h2>Booking Result</h2>
+            <p id="resultMessage"></p>
+            <p id="hallresult"></p>
+            <p id="total"></p>
+            <p id="discount"></p>
+            <p id="final"></p>
+            <p id="state"></p>
+        </div>
+        <script src="script.js"></script>
+        <link rel="stylesheet" href="style.css">
+    </div>
+    <section id="film">
+
+        <div>
+            <img src="images/Screenshot 2026-08-12 175039.png" alt="my photo">
+            <img src="images/Screenshot 2026-08-12 175039.png" alt="my photo">
+
+            <img src="images/image.png" alt="my photo">
+
+        </div>
+    </section>
+
+
+</body>
+
+</html>
